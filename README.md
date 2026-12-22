@@ -16,6 +16,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/sagardosad/leetocde/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/sagardosad/leetocde/tree/master/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/sagardosad/leetocde/tree/master/0520-detect-capital) |
+| [0567-permutation-in-string](https://github.com/sagardosad/leetocde/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/sagardosad/leetocde/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/sagardosad/leetocde/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/sagardosad/leetocde/tree/master/1021-remove-outermost-parentheses) |
@@ -76,6 +77,7 @@
 | [0234-palindrome-linked-list](https://github.com/sagardosad/leetocde/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/sagardosad/leetocde/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/sagardosad/leetocde/tree/master/0392-is-subsequence) |
+| [0567-permutation-in-string](https://github.com/sagardosad/leetocde/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/sagardosad/leetocde/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/sagardosad/leetocde/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/sagardosad/leetocde/tree/master/0905-sort-array-by-parity) |
@@ -99,6 +101,7 @@
 | [0496-next-greater-element-i](https://github.com/sagardosad/leetocde/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/sagardosad/leetocde/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/sagardosad/leetocde/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/sagardosad/leetocde/tree/master/0567-permutation-in-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/sagardosad/leetocde/tree/master/0594-longest-harmonious-subsequence) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sagardosad/leetocde/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/sagardosad/leetocde/tree/master/0904-fruit-into-baskets) |
@@ -369,6 +372,7 @@
 | [0219-contains-duplicate-ii](https://github.com/sagardosad/leetocde/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/sagardosad/leetocde/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/sagardosad/leetocde/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/sagardosad/leetocde/tree/master/0567-permutation-in-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/sagardosad/leetocde/tree/master/0594-longest-harmonious-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/sagardosad/leetocde/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/sagardosad/leetocde/tree/master/0904-fruit-into-baskets) |
