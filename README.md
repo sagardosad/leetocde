@@ -253,6 +253,7 @@
 | [0239-sliding-window-maximum](https://github.com/sagardosad/leetocde/tree/master/0239-sliding-window-maximum) |
 | [0287-find-the-duplicate-number](https://github.com/sagardosad/leetocde/tree/master/0287-find-the-duplicate-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/sagardosad/leetocde/tree/master/0318-maximum-product-of-word-lengths) |
+| [0410-split-array-largest-sum](https://github.com/sagardosad/leetocde/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/sagardosad/leetocde/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sagardosad/leetocde/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/sagardosad/leetocde/tree/master/0523-continuous-subarray-sum) |
@@ -290,6 +291,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sagardosad/leetocde/tree/master/0209-minimum-size-subarray-sum) |
+| [0410-split-array-largest-sum](https://github.com/sagardosad/leetocde/tree/master/0410-split-array-largest-sum) |
 | [0523-continuous-subarray-sum](https://github.com/sagardosad/leetocde/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/sagardosad/leetocde/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/sagardosad/leetocde/tree/master/0713-subarray-product-less-than-k) |
@@ -341,6 +343,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/sagardosad/leetocde/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0338-counting-bits](https://github.com/sagardosad/leetocde/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/sagardosad/leetocde/tree/master/0392-is-subsequence) |
+| [0410-split-array-largest-sum](https://github.com/sagardosad/leetocde/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/sagardosad/leetocde/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/sagardosad/leetocde/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/sagardosad/leetocde/tree/master/0907-sum-of-subarray-minimums) |
@@ -361,6 +364,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/sagardosad/leetocde/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/sagardosad/leetocde/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/sagardosad/leetocde/tree/master/0287-find-the-duplicate-number) |
+| [0410-split-array-largest-sum](https://github.com/sagardosad/leetocde/tree/master/0410-split-array-largest-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/sagardosad/leetocde/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/sagardosad/leetocde/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sagardosad/leetocde/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -422,6 +426,7 @@
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/sagardosad/leetocde/tree/master/0402-remove-k-digits) |
+| [0410-split-array-largest-sum](https://github.com/sagardosad/leetocde/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/sagardosad/leetocde/tree/master/0678-valid-parenthesis-string) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sagardosad/leetocde/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Heap (Priority Queue)
