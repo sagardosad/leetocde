@@ -239,6 +239,7 @@
 | [0040-combination-sum-ii](https://github.com/sagardosad/leetocde/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/sagardosad/leetocde/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/sagardosad/leetocde/tree/master/0046-permutations) |
+| [0074-search-a-2d-matrix](https://github.com/sagardosad/leetocde/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/sagardosad/leetocde/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sagardosad/leetocde/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sagardosad/leetocde/tree/master/0085-maximal-rectangle) |
@@ -361,6 +362,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/sagardosad/leetocde/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/sagardosad/leetocde/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/sagardosad/leetocde/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/sagardosad/leetocde/tree/master/0287-find-the-duplicate-number) |
@@ -451,6 +453,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/sagardosad/leetocde/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/sagardosad/leetocde/tree/master/0085-maximal-rectangle) |
 ## Doubly-Linked List
 |  |
