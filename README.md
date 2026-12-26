@@ -11,6 +11,7 @@
 | [0020-valid-parentheses](https://github.com/sagardosad/leetocde/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sagardosad/leetocde/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/sagardosad/leetocde/tree/master/0076-minimum-window-substring) |
+| [0224-basic-calculator](https://github.com/sagardosad/leetocde/tree/master/0224-basic-calculator) |
 | [0318-maximum-product-of-word-lengths](https://github.com/sagardosad/leetocde/tree/master/0318-maximum-product-of-word-lengths) |
 | [0392-is-subsequence](https://github.com/sagardosad/leetocde/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/sagardosad/leetocde/tree/master/0402-remove-k-digits) |
@@ -131,6 +132,7 @@
 | [0143-reorder-list](https://github.com/sagardosad/leetocde/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/sagardosad/leetocde/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/sagardosad/leetocde/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/sagardosad/leetocde/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/sagardosad/leetocde/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/sagardosad/leetocde/tree/master/0234-palindrome-linked-list) |
 | [0342-power-of-four](https://github.com/sagardosad/leetocde/tree/master/0342-power-of-four) |
@@ -148,6 +150,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/sagardosad/leetocde/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/sagardosad/leetocde/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/sagardosad/leetocde/tree/master/0173-binary-search-tree-iterator) |
+| [0224-basic-calculator](https://github.com/sagardosad/leetocde/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/sagardosad/leetocde/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sagardosad/leetocde/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/sagardosad/leetocde/tree/master/0234-palindrome-linked-list) |
@@ -201,6 +204,7 @@
 | [0012-integer-to-roman](https://github.com/sagardosad/leetocde/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/sagardosad/leetocde/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/sagardosad/leetocde/tree/master/0050-powx-n) |
+| [0224-basic-calculator](https://github.com/sagardosad/leetocde/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/sagardosad/leetocde/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/sagardosad/leetocde/tree/master/0342-power-of-four) |
 | [0445-add-two-numbers-ii](https://github.com/sagardosad/leetocde/tree/master/0445-add-two-numbers-ii) |
