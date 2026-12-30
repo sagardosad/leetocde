@@ -23,6 +23,7 @@ public:
                     current=current->next;
                 }
                 prev->next=current;
+                // ye khali us node ko connect kr rha hai wha pe ja nhi rha hai 
             }
             else{
                 prev=current;
