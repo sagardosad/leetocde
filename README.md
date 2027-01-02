@@ -173,6 +173,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sagardosad/leetocde/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/sagardosad/leetocde/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sagardosad/leetocde/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sagardosad/leetocde/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -241,6 +242,7 @@
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sagardosad/leetocde/tree/master/0004-median-of-two-sorted-arrays) |
 | [0018-4sum](https://github.com/sagardosad/leetocde/tree/master/0018-4sum) |
 | [0039-combination-sum](https://github.com/sagardosad/leetocde/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/sagardosad/leetocde/tree/master/0040-combination-sum-ii) |
@@ -370,6 +372,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sagardosad/leetocde/tree/master/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/sagardosad/leetocde/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/sagardosad/leetocde/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/sagardosad/leetocde/tree/master/0222-count-complete-tree-nodes) |
